@@ -1,0 +1,43 @@
+{
+  "name": "mail-trust-mcp",
+  "version": "1.0.0",
+  "description": "Official Model Context Protocol (MCP) server for MailTrust: enterprise email deliverability, recursive SPF 10-lookup audit, Proofpoint/Mimecast SEG firewall fingerprinting, and RDAP domain-age anti-fraud.",
+  "homepage": "https://mailtrust.dovafy.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dovafy-labs/mail-trust-mcp.git"
+  },
+  "author": "Dovafy Labs",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "mail-trust-mcp": "bin/mail-trust-mcp.mjs"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "README.md"
+  ],
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "email-deliverability",
+    "spf",
+    "dmarc",
+    "dkim",
+    "cold-email",
+    "anti-fraud",
+    "rdap",
+    "lead-cleaning"
+  ],
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.25.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  }
+}
